@@ -1,0 +1,16 @@
+tasks:
+- name: Cook lentils/beans
+  action: cook
+  notes: one pot; salt after cooking
+- name: Microwave frozen veg
+  action: microwave
+  args:
+    time: 5m
+- name: Portion 5 lunches
+  action: portion
+  args:
+    count: 5
+- name: Jar 5 breakfast dry mixes
+  action: portion
+  args:
+    count: 5

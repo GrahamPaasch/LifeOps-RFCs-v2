@@ -1,0 +1,8 @@
+hosts:
+- kitchen
+roles:
+- role-clean
+acceptance:
+- 2 sq ft counter clear
+- Emergency Meal staged
+- Sink soaking/empty

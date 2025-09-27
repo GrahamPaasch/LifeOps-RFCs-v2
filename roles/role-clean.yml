@@ -1,0 +1,19 @@
+tasks:
+- name: Purge rotten food
+  action: trash
+  target: fridge
+- name: Soak dishes
+  action: fill_sink
+  args:
+    water: hot
+    soap: 'yes'
+- name: Clear prep zone 2sqft
+  action: wipe
+  target: counter
+- name: Stage Emergency Meal Kit
+  action: stock
+  items:
+  - frozen_rice
+  - frozen_veg
+  - canned_beans
+  location: prep_zone

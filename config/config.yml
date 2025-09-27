@@ -1,0 +1,24 @@
+# User‑editable config for LifeOps RFCs v2
+user:
+  name: Graham
+
+budget:
+  weekly_food_cap_usd: 70
+
+defaults:
+  breakfast: "Oats + chia/flax + frozen berries"
+  lunch: "Lentil + mixed veg bowl (olive oil, spices)"
+  dinner: "Baked sweet potato + black beans + salsa + greens"
+  snack: "1 oz walnuts"
+  omega3_daily: "1 tbsp ground flax or chia"
+
+sleep:
+  lights_out: "23:30"
+  wake_time: "07:30"
+
+phone_block:
+  active_hours: "17:00-23:00"
+  domains: ["doordash.com", "ubereats.com", "grubhub.com", "postmates.com"]
+
+review:
+  weekly_time: "Sunday 18:00"

@@ -1,0 +1,8 @@
+hosts:
+- kitchen
+roles:
+- role-maintain
+cadence: daily_end_of_day
+acceptance:
+- Prep zone wiped
+- Tomorrow lunch staged

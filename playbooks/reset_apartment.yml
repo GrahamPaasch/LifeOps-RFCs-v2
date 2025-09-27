@@ -1,0 +1,10 @@
+hosts:
+- kitchen
+- bathroom
+- living_room
+roles:
+- role-clean
+acceptance:
+- Prep zone clean and staged
+- No visible trash
+- Sink not foul

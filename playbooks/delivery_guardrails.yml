@@ -1,0 +1,29 @@
+hosts:
+- phone
+- laptop
+- router
+tasks:
+- name: Logout apps
+  action: logout
+  targets:
+  - doordash
+  - ubereats
+  - grubhub
+  - postmates
+- name: Remove saved cards
+  action: remove_payment
+- name: Block sites
+  action: block
+  hours: 17:00-23:00
+  domains:
+  - doordash.com
+  - ubereats.com
+  - grubhub.com
+  - postmates.com
+- name: Emergency first rule
+  action: policy
+  value: eat_emergency_before_ordering
+acceptance:
+- No saved payment
+- Apps logged out
+- Blocks active during window

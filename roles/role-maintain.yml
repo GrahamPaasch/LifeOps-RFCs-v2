@@ -1,0 +1,10 @@
+tasks:
+- name: Nightly wipe prep zone
+  action: wipe
+  target: prep_zone
+- name: Sink empty or soaking
+  action: enforce_state
+  desired: sink_not_foul
+- name: "Front\u2011row tomorrow lunch"
+  action: stage
+  item: lunch_container

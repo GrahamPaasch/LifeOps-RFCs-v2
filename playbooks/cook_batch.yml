@@ -1,0 +1,9 @@
+hosts:
+- kitchen
+roles:
+- role-cook
+cadence: weekly
+acceptance:
+- 5 lunches portioned
+- 5 breakfast jars prepped
+- 7 nut packs bagged

@@ -1,0 +1,11 @@
+hosts:
+- cleaner_kitchen
+- cleaner_bath
+- cleaner_living
+- runner_trash
+print: printables/crew_cards/
+acceptance:
+- Apartment free of trash
+- Kitchen baseline met
+- Bathroom surfaces cleaned
+- Floors pass visual test
